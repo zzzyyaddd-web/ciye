@@ -2,8 +2,8 @@
 
 一个零后端、零联网依赖的单文件 HTML 离线刷词与错词复盘工具。最初用于解决纸质与 PDF 词表“难追踪薄弱项、难核对原表出处、复盘效率低”的问题，借助 AI 辅助开发与数据结构化清洗，沉淀为一套**“非结构化文档提取 → 原件坐标核验 → 轻量可视化复盘”**的个人提效工具。
 
-> **在线体验（GitHub Pages）**：`https://<你的GitHub用户名>.github.io/<仓库名>/`  
-> *(上传本仓库并开启 GitHub Pages 后，将上方链接替换为你的实际地址即可直接在简历中展示)*
+> **在线体验（GitHub Pages）**：`[https://zzzyyaddd-web.github.io/ciye/]`  
+>
 
 ## 为什么做这个工具（痛点与设计思路）
 
@@ -54,10 +54,7 @@
 ### 本地直接使用
 直接下载仓库中的 `index.html`，用 Chrome / Edge / Safari 双击打开即可离线使用，无需安装任何环境。
 
-### 3 步部署为简历在线演示页（GitHub Pages）
-1. 在 GitHub 新建一个公开仓库（例如 `ciye-vocab-tool`）。
-2. 将本仓库中的 `index.html` 和 `README.md` 上传至仓库根目录（`main` 分支）。
-3. 进入仓库 **Settings → Pages**，在 **Build and deployment** 下选择 **Deploy from a branch** → Branch 选 `main`、目录选 `/ (root)` → 点击 **Save**。等待 1 分钟左右即可获得可公开访问的在线链接。
+
 
 ## 版权与脱敏说明
 
